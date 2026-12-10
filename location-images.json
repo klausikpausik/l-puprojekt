@@ -1,0 +1,242 @@
+﻿[
+    {
+        "name":  "Camp Office",
+        "path":  "place-images/camp-office.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Camp%20Office",
+        "generic":  false
+    },
+    {
+        "name":  "Carter Hydro Dam",
+        "path":  "place-images/carter-hydro-dam.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Carter%20Hydro%20Dam",
+        "generic":  false
+    },
+    {
+        "name":  "Quonset Garage",
+        "path":  "place-images/quonset-garage.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Quonset%20Garage",
+        "generic":  false
+    },
+    {
+        "name":  "Fishing Camp",
+        "path":  "place-images/fishing-camp.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Fishing%20Camp",
+        "generic":  false
+    },
+    {
+        "name":  "Signal Hill",
+        "path":  "place-images/signal-hill.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Signal%20Hill",
+        "generic":  false
+    },
+    {
+        "name":  "Prepper Cache",
+        "path":  "place-images/prepper-cache.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Prepper%20Cache",
+        "generic":  true
+    },
+    {
+        "name":  "Pleasant Valley Farmstead",
+        "path":  "place-images/pleasant-valley-farmstead.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Pleasant%20Valley%20Farmstead",
+        "generic":  false
+    },
+    {
+        "name":  "The Riken",
+        "path":  "place-images/the-riken.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/The%20Riken",
+        "generic":  false
+    },
+    {
+        "name":  "Hibernia Processing",
+        "path":  "place-images/hibernia-processing.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Hibernia%20Processing",
+        "generic":  false
+    },
+    {
+        "name":  "Lonely Lighthouse",
+        "path":  "place-images/lonely-lighthouse.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Lonely%20Lighthouse",
+        "generic":  false
+    },
+    {
+        "name":  "Mountaineer\u0027s Hut",
+        "path":  "place-images/mountaineer-s-hut.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Mountaineer\u0027s%20Hut",
+        "generic":  false
+    },
+    {
+        "name":  "Summit",
+        "path":  "place-images/summit.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Summit",
+        "generic":  false
+    },
+    {
+        "name":  "Old Spence Family Homestead",
+        "path":  "place-images/old-spence-family-homestead.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Old%20Spence%20Family%20Homestead",
+        "generic":  false
+    },
+    {
+        "name":  "Prepper\u0027s Abandoned Cache",
+        "path":  "place-images/prepper-s-abandoned-cache.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Prepper\u0027s%20Abandoned%20Cache",
+        "generic":  false
+    },
+    {
+        "name":  "Hunting Lodge",
+        "path":  "place-images/hunting-lodge.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Hunting%20Lodge",
+        "generic":  false
+    },
+    {
+        "name":  "Maintenance Yard",
+        "path":  "place-images/maintenance-yard.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Maintenance%20Yard",
+        "generic":  false
+    },
+    {
+        "name":  "Orca Gas Station",
+        "path":  "place-images/orca-gas-station.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Orca%20Gas%20Station",
+        "generic":  false
+    },
+    {
+        "name":  "Paradise Meadows Farm",
+        "path":  "place-images/paradise-meadows-farm.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Paradise%20Meadows%20Farm",
+        "generic":  false
+    },
+    {
+        "name":  "Community Hall",
+        "path":  "place-images/community-hall.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Community%20Hall",
+        "generic":  false
+    },
+    {
+        "name":  "Last Resort Cannery",
+        "path":  "place-images/last-resort-cannery.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Last%20Resort%20Cannery",
+        "generic":  false
+    },
+    {
+        "name":  "Foreman\u0027s Retreat",
+        "path":  "place-images/foreman-s-retreat.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Foreman\u0027s%20Retreat",
+        "generic":  false
+    },
+    {
+        "name":  "Miner\u0027s Folly",
+        "path":  "place-images/miner-s-folly.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Miner\u0027s%20Folly",
+        "generic":  false
+    },
+    {
+        "name":  "Gold Mine",
+        "path":  "place-images/gold-mine.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Gold%20Mine",
+        "generic":  false
+    },
+    {
+        "name":  "Power Plant",
+        "path":  "place-images/power-plant.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Power%20Plant",
+        "generic":  false
+    },
+    {
+        "name":  "Main Hangar",
+        "path":  "place-images/main-hangar.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Main%20Hangar",
+        "generic":  false
+    },
+    {
+        "name":  "Control Tower",
+        "path":  "place-images/control-tower.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Control%20Tower",
+        "generic":  false
+    },
+    {
+        "name":  "Mindful Cabin",
+        "path":  "place-images/mindful-cabin.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Mindful%20Cabin",
+        "generic":  false
+    },
+    {
+        "name":  "Justy\u0027s Hovel",
+        "path":  "place-images/justy-s-hovel.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Justy\u0027s%20Hovel",
+        "generic":  false
+    },
+    {
+        "name":  "Bunker Gamma",
+        "path":  "place-images/bunker-gamma.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Bunker%20Gamma",
+        "generic":  false
+    },
+    {
+        "name":  "Bunker Alpha",
+        "path":  "place-images/bunker-alpha.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Bunker%20Alpha",
+        "generic":  false
+    },
+    {
+        "name":  "Bunker Beta",
+        "path":  "place-images/bunker-beta.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Bunker%20Beta",
+        "generic":  false
+    },
+    {
+        "name":  "Bunker Omega",
+        "path":  "place-images/bunker-omega.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Bunker%20Omega",
+        "generic":  false
+    },
+    {
+        "name":  "Field 31",
+        "path":  "place-images/field-31.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Field%2031",
+        "generic":  false
+    },
+    {
+        "name":  "Concentrator",
+        "path":  "place-images/concentrator.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Concentrator",
+        "generic":  false
+    },
+    {
+        "name":  "Langston Mine",
+        "path":  "place-images/langston-mine.png",
+        "source":  "https://thelongdark.fandom.com/wiki/Langston%20Mine",
+        "generic":  false
+    },
+    {
+        "name":  "Boss\u0027s Settlement",
+        "path":  "place-images/boss-s-settlement.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Boss\u0027s%20Settlement",
+        "generic":  false
+    },
+    {
+        "name":  "Weather Station",
+        "path":  "place-images/weather-station.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Weather%20Station",
+        "generic":  false
+    },
+    {
+        "name":  "Old Settlement",
+        "path":  "place-images/old-settlement.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Old%20Settlement",
+        "generic":  false
+    },
+    {
+        "name":  "Milton House",
+        "path":  "place-images/milton-house.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Milton%20House",
+        "generic":  false
+    },
+    {
+        "name":  "Radio Control Hut",
+        "path":  "place-images/radio-control-hut.jpg",
+        "source":  "https://thelongdark.fandom.com/wiki/Radio%20Control%20Hut",
+        "generic":  false
+    }
+]

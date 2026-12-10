@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142431">
+  <title>The Long Dark | Suure Karu saare kaart</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><img class="brand-mark" src="place-images/lonely-lighthouse.jpg" alt="The Long Darki majakas"><div><span class="eyebrow">AVASTA SUURE KARU SAART</span><strong>THE LONG DARK</strong></div></div>
+      <div class="sidebar-intro"><span class="section-number">01 / KAARDIATLAS</span><h1>Asukohtade otsing kaardil</h1><p>Vali piirkond kaardilt või nimekirjast. Lähemal kaardil saad otsida ja suurendada üksikuid kohti.</p></div>
+      <div class="search-wrap"><label for="search">Otsi piirkonda või kohta</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Näiteks Mystery Lake…" autocomplete="off"><kbd>/</kbd></div></div>
+      <div class="sidebar-list" id="sidebar-list" aria-label="Piirkonnad ja kohad"></div>
+      <div class="sidebar-foot"><span class="status-dot"></span><span id="data-status">Kaardiandmed valmis</span><button class="mobile-close" id="mobile-close" aria-label="Sulge menüü">×</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="menu-button" id="menu-button" aria-label="Ava piirkondade menüü">☰</button><div class="breadcrumbs"><button id="home-link">MAAILMAKAART</button><span id="crumb-separator" hidden> / </span><span id="crumb-current"></span></div><div class="topbar-right"><img class="topbar-compass" src="place-images/lonely-lighthouse.jpg" alt=""></div></header>
+      <section class="map-section" aria-label="Interaktiivne kaart">
+        <div class="map-head"><h2 id="map-title">Maailmakaart parandatud proportsioonidega</h2><div class="map-count"><strong id="item-count">—</strong><span id="count-label">PIIRKONDA</span></div></div>
+        <div class="map-frame" id="map-frame"><div class="map-viewport" id="map-viewport"><div class="map-stage" id="map-stage"><img id="map-image" src="2899955301_preview_GREAT_BEAR_ISLAND_MAP_v12.jpg" alt="The Long Darki maailmakaart" draggable="false"><div class="map-markers" id="map-markers"></div><div class="focus-ring" id="focus-ring" hidden></div></div></div><div class="map-shade"></div><aside class="map-photo-card" id="map-photo-card" aria-label="Valitud koha pilt" hidden><button class="map-photo-close" id="map-photo-close" type="button" aria-label="Sulge kohapilt">×</button><img id="map-photo-image" alt=""><div class="map-photo-caption"><strong id="map-photo-title"></strong><span id="map-photo-region"></span><a id="map-photo-source" href="#" target="_blank" rel="noopener">Pildi allikas ↗</a></div></aside><button class="map-legend" id="map-legend" type="button" hidden><span>IKOONIDE SELGITUSED · SUURENDA ↗</span><svg id="map-legend-preview" role="img" aria-label="Avatud kaardi ikoonide selgitused"><image></image></svg></button><div class="zoom-controls"><button id="zoom-in" aria-label="Suurenda kaarti">+</button><button id="zoom-out" aria-label="Vähenda kaarti">−</button><button id="zoom-fit" aria-label="Näita tervet kaarti">⌗</button></div><div class="loading" id="loading" hidden>Laadin kaarti…</div></div>
+        <div class="map-footer"><span id="map-footer-left">Vali piirkond kaardilt või vasakult nimekirjast.</span><button id="back-button" hidden>← Tagasi maailmakaardile</button></div>
+      </section>
+      <footer class="credits">Kaardikunst: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2899955301" target="_blank" rel="noopener">Krueger</a> ja <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3255435617" target="_blank" rel="noopener">HokuOwl</a> · Taustapilt: <a href="https://thelongdark.fandom.com/wiki/Summit" target="_blank" rel="noopener">The Long Dark Wiki</a> · Majaka pilt: <a href="https://thelongdark.fandom.com/wiki/Lonely_Lighthouse" target="_blank" rel="noopener">The Long Dark Wiki</a> · Piirkonna- ja kohainfo: <a href="https://github.com/mhellevang/longdarkmap" target="_blank" rel="noopener">longdarkmap</a> ning <a href="https://thelongdark.fandom.com/wiki/Region" target="_blank" rel="noopener">The Long Dark Wiki</a> · The Long Dark © Hinterland Studio.</footer>
+    </main>
+  </div>
+  <dialog class="legend-dialog" id="legend-dialog" aria-labelledby="legend-title"><div class="legend-dialog-head"><h2 id="legend-title"></h2><button id="legend-close" type="button" aria-label="Sulge selgitused">×</button></div><svg id="map-legend-large" role="img" aria-label="Avatud kaardi ikoonide selgitused suurelt"><image></image></svg></dialog>
+  <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="photo-title">
+    <button class="photo-close" id="photo-close" aria-label="Sulge pilt">×</button>
+    <div class="photo-heading"><span class="eyebrow accent" id="photo-kicker">ASUKOHA PILT</span><h2 id="photo-title"></h2><p id="photo-region"></p></div>
+    <img id="photo-image" alt="">
+    <div class="photo-map-preview" id="photo-map-preview" hidden><img id="photo-map-image" alt=""><span>ASUKOHT PIIRKONNAKAARDIL</span></div>
+    <div class="photo-bottom"><p id="photo-note"></p><a id="photo-source" href="#" target="_blank" rel="noopener">Vaata pildi allikat ↗</a></div>
+  </dialog>
+</body>
+</html>
+
+

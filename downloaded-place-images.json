@@ -1,0 +1,1850 @@
+[
+  {
+    "name": "Angler's Den",
+    "path": "place-images/angler-s-den.png",
+    "source": "https://thelongdark.fandom.com/wiki/Angler's%20Den",
+    "generic": false
+  },
+  {
+    "name": "Bitter Marsh",
+    "path": "place-images/bitter-marsh.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bitter%20Marsh",
+    "generic": false
+  },
+  {
+    "name": "Broad Falls",
+    "path": "place-images/broad-falls.png",
+    "source": "https://thelongdark.fandom.com/wiki/Broad%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Cave (Ash Canyon location)",
+    "path": "place-images/cave-ash-canyon-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cave%20(Ash%20Canyon%20location)",
+    "generic": false
+  },
+  {
+    "name": "Climber's Cave",
+    "path": "place-images/climber-s-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Climber's%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Fire Overlook",
+    "path": "place-images/fire-overlook.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Fire%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "High Meadow",
+    "path": "place-images/high-meadow.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/High%20Meadow",
+    "generic": false
+  },
+  {
+    "name": "Homesteader's Respite",
+    "path": "place-images/homesteader-s-respite.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Homesteader's%20Respite",
+    "generic": false
+  },
+  {
+    "name": "Long Falls",
+    "path": "place-images/long-falls.png",
+    "source": "https://thelongdark.fandom.com/wiki/Long%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Mining Camp",
+    "path": "place-images/mining-camp.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mining%20Camp",
+    "generic": false
+  },
+  {
+    "name": "Narrow Falls Cave",
+    "path": "place-images/narrow-falls-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Narrow%20Falls%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Pillar's Footrest",
+    "path": "place-images/pillar-s-footrest.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Pillar's%20Footrest",
+    "generic": false
+  },
+  {
+    "name": "Runaway Bridge",
+    "path": "place-images/runaway-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Runaway%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Shattered Cove",
+    "path": "place-images/shattered-cove.png",
+    "source": "https://thelongdark.fandom.com/wiki/Shattered%20Cove",
+    "generic": false
+  },
+  {
+    "name": "Stone Shelf Cave",
+    "path": "place-images/stone-shelf-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Stone%20Shelf%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Wolf's Jaw Overlook",
+    "path": "place-images/wolf-s-jaw-overlook.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Wolf's%20Jaw%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "Bear's Bend",
+    "path": "place-images/bear-s-bend.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bear's%20Bend",
+    "generic": false
+  },
+  {
+    "name": "Blocked Bridge",
+    "path": "place-images/blocked-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Blocked%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Bricklayer's Retreat",
+    "path": "place-images/bricklayer-s-retreat.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bricklayer's%20Retreat",
+    "generic": false
+  },
+  {
+    "name": "Cliff Cave",
+    "path": "place-images/cliff-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cliff%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Cook's Farm",
+    "path": "place-images/cook-s-farm.png",
+    "source": "https://thelongdark.fandom.com/wiki/Cook's%20Farm",
+    "generic": false
+  },
+  {
+    "name": "Creek Bed Cave",
+    "path": "place-images/creek-bed-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Creek%20Bed%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Cutty's Cave",
+    "path": "place-images/cutty-s-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Cutty's%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Fool's Corner",
+    "path": "place-images/fool-s-corner.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Fool's%20Corner",
+    "generic": false
+  },
+  {
+    "name": "Forager's Remnant",
+    "path": "place-images/forager-s-remnant.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Forager's%20Remnant",
+    "generic": false
+  },
+  {
+    "name": "Foreman's Clearcut",
+    "path": "place-images/foreman-s-clearcut.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Foreman's%20Clearcut",
+    "generic": false
+  },
+  {
+    "name": "Grand Meadow",
+    "path": "place-images/grand-meadow.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Grand%20Meadow",
+    "generic": false
+  },
+  {
+    "name": "Jailer's Residence",
+    "path": "place-images/jailer-s-residence.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Jailer's%20Residence",
+    "generic": false
+  },
+  {
+    "name": "Last Prospect",
+    "path": "place-images/last-prospect.png",
+    "source": "https://thelongdark.fandom.com/wiki/Last%20Prospect",
+    "generic": false
+  },
+  {
+    "name": "Lineworker's Hideout",
+    "path": "place-images/lineworker-s-hideout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lineworker's%20Hideout",
+    "generic": false
+  },
+  {
+    "name": "Mule Bridge",
+    "path": "place-images/mule-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mule%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Narrow Bridge",
+    "path": "place-images/narrow-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Narrow%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "No Road Cave",
+    "path": "place-images/no-road-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/No%20Road%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Old Substation",
+    "path": "place-images/old-substation.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Old%20Substation",
+    "generic": false
+  },
+  {
+    "name": "Steam Tunnels",
+    "path": "place-images/steam-tunnels.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Steam%20Tunnels",
+    "generic": false
+  },
+  {
+    "name": "Wedge Cave",
+    "path": "place-images/wedge-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Wedge%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Whistling Perch",
+    "path": "place-images/whistling-perch.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Whistling%20Perch",
+    "generic": false
+  },
+  {
+    "name": "Cannery Pier",
+    "path": "place-images/cannery-pier.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cannery%20Pier",
+    "generic": false
+  },
+  {
+    "name": "Cannery Worker Residences",
+    "path": "place-images/cannery-worker-residences.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cannery%20Worker%20Residences",
+    "generic": false
+  },
+  {
+    "name": "Coast Mountain Road",
+    "path": "place-images/coast-mountain-road.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Coast%20Mountain%20Road",
+    "generic": false
+  },
+  {
+    "name": "Coastal Highway Terminus",
+    "path": "place-images/coastal-highway-terminus.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Coastal%20Highway%20Terminus",
+    "generic": false
+  },
+  {
+    "name": "Echo One Radio Tower",
+    "path": "place-images/echo-one-radio-tower.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Echo%20One%20Radio%20Tower",
+    "generic": false
+  },
+  {
+    "name": "Fallen Lighthouse",
+    "path": "place-images/fallen-lighthouse.png",
+    "source": "https://thelongdark.fandom.com/wiki/Fallen%20Lighthouse",
+    "generic": false
+  },
+  {
+    "name": "Frozen Delta",
+    "path": "place-images/frozen-delta.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Frozen%20Delta",
+    "generic": false
+  },
+  {
+    "name": "Island Cave",
+    "path": "place-images/island-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Island%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Landslide (Bleak Inlet)",
+    "path": "place-images/landslide-bleak-inlet.png",
+    "source": "https://thelongdark.fandom.com/wiki/Landslide%20(Bleak%20Inlet)",
+    "generic": false
+  },
+  {
+    "name": "Long Bridge",
+    "path": "place-images/long-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Long%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Lower Raven Falls",
+    "path": "place-images/lower-raven-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lower%20Raven%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Pensive Lookout",
+    "path": "place-images/pensive-lookout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Pensive%20Lookout",
+    "generic": false
+  },
+  {
+    "name": "Raven Crossing",
+    "path": "place-images/raven-crossing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Raven%20Crossing",
+    "generic": false
+  },
+  {
+    "name": "Ravine's End Waterfall",
+    "path": "place-images/ravine-s-end-waterfall.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Ravine's%20End%20Waterfall",
+    "generic": false
+  },
+  {
+    "name": "Secret Mountain Path",
+    "path": "place-images/secret-mountain-path.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Secret%20Mountain%20Path",
+    "generic": false
+  },
+  {
+    "name": "Summit at Ravine's End",
+    "path": "place-images/summit-at-ravine-s-end.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Summit%20at%20Ravine's%20End",
+    "generic": false
+  },
+  {
+    "name": "Trailers west of the Cannery",
+    "path": "place-images/trailers-west-of-the-cannery.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Trailers%20west%20of%20the%20Cannery",
+    "generic": false
+  },
+  {
+    "name": "Washed Out Trailers",
+    "path": "place-images/washed-out-trailers.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Washed%20Out%20Trailers",
+    "generic": false
+  },
+  {
+    "name": "Workshop",
+    "path": "place-images/workshop.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Workshop",
+    "generic": false
+  },
+  {
+    "name": "Broken Bridge (Broken Railroad location)",
+    "path": "place-images/broken-bridge-broken-railroad-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Broken%20Bridge%20(Broken%20Railroad%20location)",
+    "generic": false
+  },
+  {
+    "name": "Hunter's Blind",
+    "path": "place-images/hunter-s-blind.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Hunter's%20Blind",
+    "generic": false
+  },
+  {
+    "name": "Landslide",
+    "path": "place-images/landslide.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Landslide",
+    "generic": false
+  },
+  {
+    "name": "Locomotive Engine",
+    "path": "place-images/locomotive-engine.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Locomotive%20Engine",
+    "generic": false
+  },
+  {
+    "name": "Rickety Foot Bridge",
+    "path": "place-images/rickety-foot-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Rickety%20Foot%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Abandoned Lookout",
+    "path": "place-images/abandoned-lookout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Abandoned%20Lookout",
+    "generic": false
+  },
+  {
+    "name": "Bear Creek Campground",
+    "path": "place-images/bear-creek-campground.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bear%20Creek%20Campground",
+    "generic": false
+  },
+  {
+    "name": "Coastal House",
+    "path": "place-images/coastal-house.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Coastal%20House",
+    "generic": false
+  },
+  {
+    "name": "Coastal Townsite",
+    "path": "place-images/coastal-townsite.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Coastal%20Townsite",
+    "generic": false
+  },
+  {
+    "name": "Commuter's Lament",
+    "path": "place-images/commuter-s-lament.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Commuter's%20Lament",
+    "generic": false
+  },
+  {
+    "name": "Fishing Hut",
+    "path": "place-images/fishing-hut.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Fishing%20Hut",
+    "generic": false
+  },
+  {
+    "name": "Jackrabbit Island",
+    "path": "place-images/jackrabbit-island.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Jackrabbit%20Island",
+    "generic": false
+  },
+  {
+    "name": "Log Sort",
+    "path": "place-images/log-sort.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Log%20Sort",
+    "generic": false
+  },
+  {
+    "name": "Misanthrope's Homestead",
+    "path": "place-images/misanthrope-s-homestead.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Misanthrope's%20Homestead",
+    "generic": false
+  },
+  {
+    "name": "Rabbit Grove",
+    "path": "place-images/rabbit-grove.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Rabbit%20Grove",
+    "generic": false
+  },
+  {
+    "name": "Rockfall",
+    "path": "place-images/rockfall.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Rockfall",
+    "generic": false
+  },
+  {
+    "name": "Silent Clearing",
+    "path": "place-images/silent-clearing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Silent%20Clearing",
+    "generic": false
+  },
+  {
+    "name": "The Tooth",
+    "path": "place-images/the-tooth.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/The%20Tooth",
+    "generic": false
+  },
+  {
+    "name": "Train Unloading",
+    "path": "place-images/train-unloading.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Train%20Unloading",
+    "generic": false
+  },
+  {
+    "name": "Waterfront Cottages",
+    "path": "place-images/waterfront-cottages.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Waterfront%20Cottages",
+    "generic": false
+  },
+  {
+    "name": "Abandoned Harris Home",
+    "path": "place-images/abandoned-harris-home.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Abandoned%20Harris%20Home",
+    "generic": false
+  },
+  {
+    "name": "Basement (Crumbling Highway)",
+    "path": "place-images/basement-crumbling-highway.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Basement%20(Crumbling%20Highway)",
+    "generic": false
+  },
+  {
+    "name": "Road Collapse",
+    "path": "place-images/road-collapse.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Road%20Collapse",
+    "generic": false
+  },
+  {
+    "name": "The Arch (Old Island Connector location)",
+    "path": "place-images/the-arch-old-island-connector-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/The%20Arch%20(Old%20Island%20Connector%20location)",
+    "generic": false
+  },
+  {
+    "name": "Abandoned Mine No. 5",
+    "path": "place-images/abandoned-mine-no-5.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Abandoned%20Mine%20No.%205",
+    "generic": false
+  },
+  {
+    "name": "Blocked Highway",
+    "path": "place-images/blocked-highway.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Blocked%20Highway",
+    "generic": false
+  },
+  {
+    "name": "Broken Bridge (Desolation Point location)",
+    "path": "place-images/broken-bridge-desolation-point-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Broken%20Bridge%20(Desolation%20Point%20location)",
+    "generic": false
+  },
+  {
+    "name": "Cave (Desolation Point location)",
+    "path": "place-images/cave-desolation-point-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cave%20(Desolation%20Point%20location)",
+    "generic": false
+  },
+  {
+    "name": "Katie's Secluded Corner",
+    "path": "place-images/katie-s-secluded-corner.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Katie's%20Secluded%20Corner",
+    "generic": false
+  },
+  {
+    "name": "Little Island",
+    "path": "place-images/little-island.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Little%20Island",
+    "generic": false
+  },
+  {
+    "name": "Matt's Truck",
+    "path": "place-images/matt-s-truck.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Matt's%20Truck",
+    "generic": false
+  },
+  {
+    "name": "Stone Church",
+    "path": "place-images/stone-church.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Stone%20Church",
+    "generic": false
+  },
+  {
+    "name": "Waterfall",
+    "path": "place-images/waterfall.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Waterfall",
+    "generic": false
+  },
+  {
+    "name": "Foundered Track",
+    "path": "place-images/foundered-track.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Foundered%20Track",
+    "generic": false
+  },
+  {
+    "name": "Freighthopper's Rockfall",
+    "path": "place-images/freighthopper-s-rockfall.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Freighthopper's%20Rockfall",
+    "generic": false
+  },
+  {
+    "name": "Oddment Falls",
+    "path": "place-images/oddment-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Oddment%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Platelayer's Shortcut",
+    "path": "place-images/platelayer-s-shortcut.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Platelayer's%20Shortcut",
+    "generic": false
+  },
+  {
+    "name": "Remnant Cave",
+    "path": "place-images/remnant-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Remnant%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Steely Chasm",
+    "path": "place-images/steely-chasm.png",
+    "source": "https://thelongdark.fandom.com/wiki/Steely%20Chasm",
+    "generic": false
+  },
+  {
+    "name": "Surfeit Trestle",
+    "path": "place-images/surfeit-trestle.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Surfeit%20Trestle",
+    "generic": false
+  },
+  {
+    "name": "Abandoned Camp",
+    "path": "place-images/abandoned-camp.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Abandoned%20Camp",
+    "generic": false
+  },
+  {
+    "name": "Bunkhouses",
+    "path": "place-images/bunkhouses.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bunkhouses",
+    "generic": false
+  },
+  {
+    "name": "Hat Creek",
+    "path": "place-images/hat-creek.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Hat%20Creek",
+    "generic": false
+  },
+  {
+    "name": "High Blind",
+    "path": "place-images/high-blind.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/High%20Blind",
+    "generic": false
+  },
+  {
+    "name": "Low Blind",
+    "path": "place-images/low-blind.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Low%20Blind",
+    "generic": false
+  },
+  {
+    "name": "Marsh Ridge",
+    "path": "place-images/marsh-ridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Marsh%20Ridge",
+    "generic": false
+  },
+  {
+    "name": "Muskeg Overlook",
+    "path": "place-images/muskeg-overlook.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Muskeg%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "Old Bear's Den",
+    "path": "place-images/old-bear-s-den.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Old%20Bear's%20Den",
+    "generic": false
+  },
+  {
+    "name": "Poacher's Camp",
+    "path": "place-images/poacher-s-camp.png",
+    "source": "https://thelongdark.fandom.com/wiki/Poacher's%20Camp",
+    "generic": false
+  },
+  {
+    "name": "Shortwave Tower",
+    "path": "place-images/shortwave-tower.png",
+    "source": "https://thelongdark.fandom.com/wiki/Shortwave%20Tower",
+    "generic": false
+  },
+  {
+    "name": "Shortwave Tower East",
+    "path": "place-images/shortwave-tower-east.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Shortwave%20Tower%20East",
+    "generic": false
+  },
+  {
+    "name": "Shortwave Tower West",
+    "path": "place-images/shortwave-tower-west.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Shortwave%20Tower%20West",
+    "generic": false
+  },
+  {
+    "name": "Waterfall (Forlorn Muskeg)",
+    "path": "place-images/waterfall-forlorn-muskeg.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Waterfall%20(Forlorn%20Muskeg)",
+    "generic": false
+  },
+  {
+    "name": "Archie's Crawlspace",
+    "path": "place-images/archie-s-crawlspace.png",
+    "source": "https://thelongdark.fandom.com/wiki/Archie's%20Crawlspace",
+    "generic": false
+  },
+  {
+    "name": "Brittle Cave",
+    "path": "place-images/brittle-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Brittle%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Cargomaster's Trailer",
+    "path": "place-images/cargomaster-s-trailer.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cargomaster's%20Trailer",
+    "generic": false
+  },
+  {
+    "name": "Cove",
+    "path": "place-images/cove.png",
+    "source": "https://thelongdark.fandom.com/wiki/Cove",
+    "generic": false
+  },
+  {
+    "name": "Drift Island",
+    "path": "place-images/drift-island.png",
+    "source": "https://thelongdark.fandom.com/wiki/Drift%20Island",
+    "generic": false
+  },
+  {
+    "name": "Fallow Dugout",
+    "path": "place-images/fallow-dugout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Fallow%20Dugout",
+    "generic": false
+  },
+  {
+    "name": "Final Approach",
+    "path": "place-images/final-approach.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Final%20Approach",
+    "generic": false
+  },
+  {
+    "name": "Frost Cave",
+    "path": "place-images/frost-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Frost%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Grip's Cave",
+    "path": "place-images/grip-s-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Grip's%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Hangar Basement",
+    "path": "place-images/hangar-basement.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Hangar%20Basement",
+    "generic": false
+  },
+  {
+    "name": "Island Cottage",
+    "path": "place-images/island-cottage.png",
+    "source": "https://thelongdark.fandom.com/wiki/Island%20Cottage",
+    "generic": false
+  },
+  {
+    "name": "Junker's Paddock",
+    "path": "place-images/junker-s-paddock.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Junker's%20Paddock",
+    "generic": false
+  },
+  {
+    "name": "Shoulder Lake",
+    "path": "place-images/shoulder-lake.png",
+    "source": "https://thelongdark.fandom.com/wiki/Shoulder%20Lake",
+    "generic": false
+  },
+  {
+    "name": "Spotter's Blind",
+    "path": "place-images/spotter-s-blind.png",
+    "source": "https://thelongdark.fandom.com/wiki/Spotter's%20Blind",
+    "generic": false
+  },
+  {
+    "name": "Stony Passage",
+    "path": "place-images/stony-passage.png",
+    "source": "https://thelongdark.fandom.com/wiki/Stony%20Passage",
+    "generic": false
+  },
+  {
+    "name": "Sudden Washout",
+    "path": "place-images/sudden-washout.png",
+    "source": "https://thelongdark.fandom.com/wiki/Sudden%20Washout",
+    "generic": false
+  },
+  {
+    "name": "Surveyor's Memory",
+    "path": "place-images/surveyor-s-memory.png",
+    "source": "https://thelongdark.fandom.com/wiki/Surveyor's%20Memory",
+    "generic": false
+  },
+  {
+    "name": "Terminal",
+    "path": "place-images/terminal.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Terminal",
+    "generic": false
+  },
+  {
+    "name": "Whealy's Turn",
+    "path": "place-images/whealy-s-turn.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Whealy's%20Turn",
+    "generic": false
+  },
+  {
+    "name": "Banner Falls",
+    "path": "place-images/banner-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Banner%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Cloudtop Falls",
+    "path": "place-images/cloudtop-falls.png",
+    "source": "https://thelongdark.fandom.com/wiki/Cloudtop%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Hushed River",
+    "path": "place-images/hushed-river.png",
+    "source": "https://thelongdark.fandom.com/wiki/Hushed%20River",
+    "generic": false
+  },
+  {
+    "name": "Ice Cave",
+    "path": "place-images/ice-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Ice%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Lake Cave",
+    "path": "place-images/lake-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lake%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Landslide (Hushed River Valley)",
+    "path": "place-images/landslide-hushed-river-valley.png",
+    "source": "https://thelongdark.fandom.com/wiki/Landslide%20(Hushed%20River%20Valley)",
+    "generic": false
+  },
+  {
+    "name": "Little Bear and Cub Falls",
+    "path": "place-images/little-bear-and-cub-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Little%20Bear%20and%20Cub%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Lonely Cave",
+    "path": "place-images/lonely-cave.png",
+    "source": "https://thelongdark.fandom.com/wiki/Lonely%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Long Shot Falls",
+    "path": "place-images/long-shot-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Long%20Shot%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Mammoth Falls",
+    "path": "place-images/mammoth-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mammoth%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Many Falls Vista",
+    "path": "place-images/many-falls-vista.png",
+    "source": "https://thelongdark.fandom.com/wiki/Many%20Falls%20Vista",
+    "generic": false
+  },
+  {
+    "name": "Monolith Lake",
+    "path": "place-images/monolith-lake.png",
+    "source": "https://thelongdark.fandom.com/wiki/Monolith%20Lake",
+    "generic": false
+  },
+  {
+    "name": "Moose Overlook",
+    "path": "place-images/moose-overlook.png",
+    "source": "https://thelongdark.fandom.com/wiki/Moose%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "Mysterious Signal Fire",
+    "path": "place-images/mysterious-signal-fire.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mysterious%20Signal%20Fire",
+    "generic": false
+  },
+  {
+    "name": "Offset Falls",
+    "path": "place-images/offset-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Offset%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Peak Cave",
+    "path": "place-images/peak-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Peak%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Pensive Vista",
+    "path": "place-images/pensive-vista.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Pensive%20Vista",
+    "generic": false
+  },
+  {
+    "name": "Quarrelling Falls",
+    "path": "place-images/quarrelling-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Quarrelling%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Reclusive Falls",
+    "path": "place-images/reclusive-falls.png",
+    "source": "https://thelongdark.fandom.com/wiki/Reclusive%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Stairsteps Lake",
+    "path": "place-images/stairsteps-lake.png",
+    "source": "https://thelongdark.fandom.com/wiki/Stairsteps%20Lake",
+    "generic": false
+  },
+  {
+    "name": "Twin Sisters Falls",
+    "path": "place-images/twin-sisters-falls.png",
+    "source": "https://thelongdark.fandom.com/wiki/Twin%20Sisters%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Valley Cave",
+    "path": "place-images/valley-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Valley%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Valley View Point",
+    "path": "place-images/valley-view-point.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Valley%20View%20Point",
+    "generic": false
+  },
+  {
+    "name": "Watchful Falls",
+    "path": "place-images/watchful-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Watchful%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Builder's Bridge",
+    "path": "place-images/builder-s-bridge.png",
+    "source": "https://thelongdark.fandom.com/wiki/Builder's%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Forester's Hermitage",
+    "path": "place-images/forester-s-hermitage.png",
+    "source": "https://thelongdark.fandom.com/wiki/Forester's%20Hermitage",
+    "generic": false
+  },
+  {
+    "name": "Keeper's Pass North",
+    "path": "place-images/keeper-s-pass-north.png",
+    "source": "https://thelongdark.fandom.com/wiki/Keeper's%20Pass%20North",
+    "generic": false
+  },
+  {
+    "name": "Keeper's Pass South",
+    "path": "place-images/keeper-s-pass-south.png",
+    "source": "https://thelongdark.fandom.com/wiki/Keeper's%20Pass%20South",
+    "generic": false
+  },
+  {
+    "name": "Mirthless Fork",
+    "path": "place-images/mirthless-fork.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mirthless%20Fork",
+    "generic": false
+  },
+  {
+    "name": "The Toe",
+    "path": "place-images/the-toe.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/The%20Toe",
+    "generic": false
+  },
+  {
+    "name": "Bank Manager's House",
+    "path": "place-images/bank-manager-s-house.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bank%20Manager's%20House",
+    "generic": false
+  },
+  {
+    "name": "Cave (Mountain Town location)",
+    "path": "place-images/cave-mountain-town-location.png",
+    "source": "https://thelongdark.fandom.com/wiki/Cave%20(Mountain%20Town%20location)",
+    "generic": false
+  },
+  {
+    "name": "Convenience Store",
+    "path": "place-images/convenience-store.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Convenience%20Store",
+    "generic": false
+  },
+  {
+    "name": "Crashed Prison Transport Bus",
+    "path": "place-images/crashed-prison-transport-bus.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Crashed%20Prison%20Transport%20Bus",
+    "generic": false
+  },
+  {
+    "name": "Graveyard",
+    "path": "place-images/graveyard.png",
+    "source": "https://thelongdark.fandom.com/wiki/Graveyard",
+    "generic": false
+  },
+  {
+    "name": "Hermit's Cabin",
+    "path": "place-images/hermit-s-cabin.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Hermit's%20Cabin",
+    "generic": false
+  },
+  {
+    "name": "Mackenzie's Crashed Plane",
+    "path": "place-images/mackenzie-s-crashed-plane.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mackenzie's%20Crashed%20Plane",
+    "generic": false
+  },
+  {
+    "name": "Milton",
+    "path": "place-images/milton.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Milton",
+    "generic": false
+  },
+  {
+    "name": "Milton Basin",
+    "path": "place-images/milton-basin.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Milton%20Basin",
+    "generic": false
+  },
+  {
+    "name": "Milton Credit Union",
+    "path": "place-images/milton-credit-union.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Milton%20Credit%20Union",
+    "generic": false
+  },
+  {
+    "name": "Milton House (Grey Mother's)",
+    "path": "place-images/milton-house-grey-mother-s.png",
+    "source": "https://thelongdark.fandom.com/wiki/Milton%20House%20(Grey%20Mother's)",
+    "generic": false
+  },
+  {
+    "name": "Milton Park",
+    "path": "place-images/milton-park.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Milton%20Park",
+    "generic": false
+  },
+  {
+    "name": "Milton Post Office",
+    "path": "place-images/milton-post-office.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Milton%20Post%20Office",
+    "generic": false
+  },
+  {
+    "name": "Milton Water Tower",
+    "path": "place-images/milton-water-tower.png",
+    "source": "https://thelongdark.fandom.com/wiki/Milton%20Water%20Tower",
+    "generic": false
+  },
+  {
+    "name": "Old Schoolhouse",
+    "path": "place-images/old-schoolhouse.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Old%20Schoolhouse",
+    "generic": false
+  },
+  {
+    "name": "Picnic Area",
+    "path": "place-images/picnic-area.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Picnic%20Area",
+    "generic": false
+  },
+  {
+    "name": "Radio Tower",
+    "path": "place-images/radio-tower.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Radio%20Tower",
+    "generic": false
+  },
+  {
+    "name": "Rocky Refuge",
+    "path": "place-images/rocky-refuge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Rocky%20Refuge",
+    "generic": false
+  },
+  {
+    "name": "Spruce Falls Bridge",
+    "path": "place-images/spruce-falls-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Spruce%20Falls%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "St. Christopher's Church",
+    "path": "place-images/st-christopher-s-church.png",
+    "source": "https://thelongdark.fandom.com/wiki/St.%20Christopher's%20Church",
+    "generic": false
+  },
+  {
+    "name": "The Arch (Mountain Town location)",
+    "path": "place-images/the-arch-mountain-town-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/The%20Arch%20(Mountain%20Town%20location)",
+    "generic": false
+  },
+  {
+    "name": "Tractor",
+    "path": "place-images/tractor.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Tractor",
+    "generic": false
+  },
+  {
+    "name": "Trailer (Mountain Town Region)",
+    "path": "place-images/trailer-mountain-town-region.png",
+    "source": "https://thelongdark.fandom.com/wiki/Trailer%20(Mountain%20Town%20Region)",
+    "generic": false
+  },
+  {
+    "name": "Wood Lot",
+    "path": "place-images/wood-lot.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Wood%20Lot",
+    "generic": false
+  },
+  {
+    "name": "Alan's Cave",
+    "path": "place-images/alan-s-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Alan's%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Clearcut",
+    "path": "place-images/clearcut.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Clearcut",
+    "generic": false
+  },
+  {
+    "name": "Dave's Quiet Clearing",
+    "path": "place-images/dave-s-quiet-clearing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Dave's%20Quiet%20Clearing",
+    "generic": false
+  },
+  {
+    "name": "Deadfall Area",
+    "path": "place-images/deadfall-area.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Deadfall%20Area",
+    "generic": false
+  },
+  {
+    "name": "Derailment",
+    "path": "place-images/derailment.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Derailment",
+    "generic": false
+  },
+  {
+    "name": "Destroyed Lookout",
+    "path": "place-images/destroyed-lookout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Destroyed%20Lookout",
+    "generic": false
+  },
+  {
+    "name": "Forestry Lookout",
+    "path": "place-images/forestry-lookout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Forestry%20Lookout",
+    "generic": false
+  },
+  {
+    "name": "Frozen Creek",
+    "path": "place-images/frozen-creek.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Frozen%20Creek",
+    "generic": false
+  },
+  {
+    "name": "Ice Fishing Huts",
+    "path": "place-images/ice-fishing-huts.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Ice%20Fishing%20Huts",
+    "generic": false
+  },
+  {
+    "name": "Lake Cabins",
+    "path": "place-images/lake-cabins.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lake%20Cabins",
+    "generic": false
+  },
+  {
+    "name": "Lake Overlook",
+    "path": "place-images/lake-overlook.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lake%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "Lake Trail",
+    "path": "place-images/lake-trail.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lake%20Trail",
+    "generic": false
+  },
+  {
+    "name": "Logging Camp",
+    "path": "place-images/logging-camp.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Logging%20Camp",
+    "generic": false
+  },
+  {
+    "name": "Lone Lake Cabin",
+    "path": "place-images/lone-lake-cabin.png",
+    "source": "https://thelongdark.fandom.com/wiki/Lone%20Lake%20Cabin",
+    "generic": false
+  },
+  {
+    "name": "Lookout (Mystery Lake location)",
+    "path": "place-images/lookout-mystery-lake-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lookout%20(Mystery%20Lake%20location)",
+    "generic": false
+  },
+  {
+    "name": "Max's Last Stand",
+    "path": "place-images/max-s-last-stand.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Max's%20Last%20Stand",
+    "generic": false
+  },
+  {
+    "name": "Mystery Lake (location)",
+    "path": "place-images/mystery-lake-location.png",
+    "source": "https://thelongdark.fandom.com/wiki/Mystery%20Lake%20(location)",
+    "generic": false
+  },
+  {
+    "name": "Mystery Lake (Western Access)",
+    "path": "place-images/mystery-lake-western-access.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Mystery%20Lake%20(Western%20Access)",
+    "generic": false
+  },
+  {
+    "name": "Rail Tunnel",
+    "path": "place-images/rail-tunnel.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Rail%20Tunnel",
+    "generic": false
+  },
+  {
+    "name": "River (Northern Access)",
+    "path": "place-images/river-northern-access.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/River%20(Northern%20Access)",
+    "generic": false
+  },
+  {
+    "name": "River (Southern Access)",
+    "path": "place-images/river-southern-access.png",
+    "source": "https://thelongdark.fandom.com/wiki/River%20(Southern%20Access)",
+    "generic": false
+  },
+  {
+    "name": "Train Bridge",
+    "path": "place-images/train-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Train%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Train Loading Area",
+    "path": "place-images/train-loading-area.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Train%20Loading%20Area",
+    "generic": false
+  },
+  {
+    "name": "Unnamed Pond",
+    "path": "place-images/unnamed-pond.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Unnamed%20Pond",
+    "generic": false
+  },
+  {
+    "name": "Barn (Molly's)",
+    "path": "place-images/barn-molly-s.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Barn%20(Molly's)",
+    "generic": false
+  },
+  {
+    "name": "Burned Ridge Cave",
+    "path": "place-images/burned-ridge-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Burned%20Ridge%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Cascading Falls",
+    "path": "place-images/cascading-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cascading%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Contemplation Bridge",
+    "path": "place-images/contemplation-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Contemplation%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Crash Site (Pleasant Valley)",
+    "path": "place-images/crash-site-pleasant-valley.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Crash%20Site%20(Pleasant%20Valley)",
+    "generic": false
+  },
+  {
+    "name": "Crossroads House",
+    "path": "place-images/crossroads-house.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Crossroads%20House",
+    "generic": false
+  },
+  {
+    "name": "Derelict Cabins",
+    "path": "place-images/derelict-cabins.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Derelict%20Cabins",
+    "generic": false
+  },
+  {
+    "name": "Draft Dodger's Cabin",
+    "path": "place-images/draft-dodger-s-cabin.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Draft%20Dodger's%20Cabin",
+    "generic": false
+  },
+  {
+    "name": "End of the Road",
+    "path": "place-images/end-of-the-road.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/End%20of%20the%20Road",
+    "generic": false
+  },
+  {
+    "name": "Forest Cave (Pleasant Valley location)",
+    "path": "place-images/forest-cave-pleasant-valley-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Forest%20Cave%20(Pleasant%20Valley%20location)",
+    "generic": false
+  },
+  {
+    "name": "Heartbreak Bridge",
+    "path": "place-images/heartbreak-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Heartbreak%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Hilltop Cave",
+    "path": "place-images/hilltop-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Hilltop%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Lonely Homestead",
+    "path": "place-images/lonely-homestead.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lonely%20Homestead",
+    "generic": false
+  },
+  {
+    "name": "Long Curve",
+    "path": "place-images/long-curve.png",
+    "source": "https://thelongdark.fandom.com/wiki/Long%20Curve",
+    "generic": false
+  },
+  {
+    "name": "Lower Falls",
+    "path": "place-images/lower-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lower%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Misty Falls Cave",
+    "path": "place-images/misty-falls-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Misty%20Falls%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Misty Falls Picnic Area",
+    "path": "place-images/misty-falls-picnic-area.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Misty%20Falls%20Picnic%20Area",
+    "generic": false
+  },
+  {
+    "name": "Pensive Pond",
+    "path": "place-images/pensive-pond.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Pensive%20Pond",
+    "generic": false
+  },
+  {
+    "name": "Picnic Spot",
+    "path": "place-images/picnic-spot.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Picnic%20Spot",
+    "generic": false
+  },
+  {
+    "name": "Pleasant Valley Church",
+    "path": "place-images/pleasant-valley-church.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Pleasant%20Valley%20Church",
+    "generic": false
+  },
+  {
+    "name": "Pleasant Valley Outbuildings",
+    "path": "place-images/pleasant-valley-outbuildings.png",
+    "source": "https://thelongdark.fandom.com/wiki/Pleasant%20Valley%20Outbuildings",
+    "generic": false
+  },
+  {
+    "name": "Point of Disagreement",
+    "path": "place-images/point-of-disagreement.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Point%20of%20Disagreement",
+    "generic": false
+  },
+  {
+    "name": "Rural Store",
+    "path": "place-images/rural-store.png",
+    "source": "https://thelongdark.fandom.com/wiki/Rural%20Store",
+    "generic": false
+  },
+  {
+    "name": "Skeeter's Ridge",
+    "path": "place-images/skeeter-s-ridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Skeeter's%20Ridge",
+    "generic": false
+  },
+  {
+    "name": "Thomson's Crossing",
+    "path": "place-images/thomson-s-crossing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Thomson's%20Crossing",
+    "generic": false
+  },
+  {
+    "name": "Upper Falls",
+    "path": "place-images/upper-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Upper%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Raven Falls Trestle",
+    "path": "place-images/raven-falls-trestle.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Raven%20Falls%20Trestle",
+    "generic": false
+  },
+  {
+    "name": "Ravine Basin",
+    "path": "place-images/ravine-basin.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Ravine%20Basin",
+    "generic": false
+  },
+  {
+    "name": "Ambler's Lake",
+    "path": "place-images/ambler-s-lake.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Ambler's%20Lake",
+    "generic": false
+  },
+  {
+    "name": "Baneful Bridge",
+    "path": "place-images/baneful-bridge.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Baneful%20Bridge",
+    "generic": false
+  },
+  {
+    "name": "Basement (Sundered Pass)",
+    "path": "place-images/basement-sundered-pass.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Basement%20(Sundered%20Pass)",
+    "generic": false
+  },
+  {
+    "name": "Bolt Chopper's Haven",
+    "path": "place-images/bolt-chopper-s-haven.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bolt%20Chopper's%20Haven",
+    "generic": false
+  },
+  {
+    "name": "Cabin (Sundered Pass)",
+    "path": "place-images/cabin-sundered-pass.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cabin%20(Sundered%20Pass)",
+    "generic": false
+  },
+  {
+    "name": "Cascading Gap",
+    "path": "place-images/cascading-gap.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cascading%20Gap",
+    "generic": false
+  },
+  {
+    "name": "Final Refuge",
+    "path": "place-images/final-refuge.png",
+    "source": "https://thelongdark.fandom.com/wiki/Final%20Refuge",
+    "generic": false
+  },
+  {
+    "name": "Giant's Thumbprint",
+    "path": "place-images/giant-s-thumbprint.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Giant's%20Thumbprint",
+    "generic": false
+  },
+  {
+    "name": "High Peak Plateau",
+    "path": "place-images/high-peak-plateau.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/High%20Peak%20Plateau",
+    "generic": false
+  },
+  {
+    "name": "Idle Hideout",
+    "path": "place-images/idle-hideout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Idle%20Hideout",
+    "generic": false
+  },
+  {
+    "name": "Juniper Runoff",
+    "path": "place-images/juniper-runoff.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Juniper%20Runoff",
+    "generic": false
+  },
+  {
+    "name": "Last Lonely House",
+    "path": "place-images/last-lonely-house.png",
+    "source": "https://thelongdark.fandom.com/wiki/Last%20Lonely%20House",
+    "generic": false
+  },
+  {
+    "name": "Lotte's Rest",
+    "path": "place-images/lotte-s-rest.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Lotte's%20Rest",
+    "generic": false
+  },
+  {
+    "name": "Miserable Haunt",
+    "path": "place-images/miserable-haunt.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Miserable%20Haunt",
+    "generic": false
+  },
+  {
+    "name": "Ogre's Teardrop",
+    "path": "place-images/ogre-s-teardrop.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Ogre's%20Teardrop",
+    "generic": false
+  },
+  {
+    "name": "Perilous Crossing",
+    "path": "place-images/perilous-crossing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Perilous%20Crossing",
+    "generic": false
+  },
+  {
+    "name": "Placid Notch",
+    "path": "place-images/placid-notch.png",
+    "source": "https://thelongdark.fandom.com/wiki/Placid%20Notch",
+    "generic": false
+  },
+  {
+    "name": "Prayerful Window",
+    "path": "place-images/prayerful-window.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Prayerful%20Window",
+    "generic": false
+  },
+  {
+    "name": "Reluctant Shortcut",
+    "path": "place-images/reluctant-shortcut.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Reluctant%20Shortcut",
+    "generic": false
+  },
+  {
+    "name": "Roamer's Cave",
+    "path": "place-images/roamer-s-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Roamer's%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Route One Waterfall",
+    "path": "place-images/route-one-waterfall.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Route%20One%20Waterfall",
+    "generic": false
+  },
+  {
+    "name": "Second Pillar",
+    "path": "place-images/second-pillar.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Second%20Pillar",
+    "generic": false
+  },
+  {
+    "name": "Seedling Spring",
+    "path": "place-images/seedling-spring.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Seedling%20Spring",
+    "generic": false
+  },
+  {
+    "name": "Station Bunkhouse",
+    "path": "place-images/station-bunkhouse.png",
+    "source": "https://thelongdark.fandom.com/wiki/Station%20Bunkhouse",
+    "generic": false
+  },
+  {
+    "name": "Unyielding Inundation",
+    "path": "place-images/unyielding-inundation.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Unyielding%20Inundation",
+    "generic": false
+  },
+  {
+    "name": "Andre's Peak",
+    "path": "place-images/andre-s-peak.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Andre's%20Peak",
+    "generic": false
+  },
+  {
+    "name": "Cave (Timberwolf Mountain location 1)",
+    "path": "place-images/cave-timberwolf-mountain-location-1.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cave%20(Timberwolf%20Mountain%20location%201)",
+    "generic": false
+  },
+  {
+    "name": "Cave (Timberwolf Mountain location 2)",
+    "path": "place-images/cave-timberwolf-mountain-location-2.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Cave%20(Timberwolf%20Mountain%20location%202)",
+    "generic": false
+  },
+  {
+    "name": "Chasm Cave",
+    "path": "place-images/chasm-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Chasm%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Crystal Lake",
+    "path": "place-images/crystal-lake.png",
+    "source": "https://thelongdark.fandom.com/wiki/Crystal%20Lake",
+    "generic": false
+  },
+  {
+    "name": "Deer Clearing",
+    "path": "place-images/deer-clearing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Deer%20Clearing",
+    "generic": false
+  },
+  {
+    "name": "Echo Peak East",
+    "path": "place-images/echo-peak-east.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Echo%20Peak%20East",
+    "generic": false
+  },
+  {
+    "name": "Echo Peak West",
+    "path": "place-images/echo-peak-west.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Echo%20Peak%20West",
+    "generic": false
+  },
+  {
+    "name": "Echo Ravine",
+    "path": "place-images/echo-ravine.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Echo%20Ravine",
+    "generic": false
+  },
+  {
+    "name": "Engine (East)",
+    "path": "place-images/engine-east.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Engine%20(East)",
+    "generic": false
+  },
+  {
+    "name": "Engine (West)",
+    "path": "place-images/engine-west.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Engine%20(West)",
+    "generic": false
+  },
+  {
+    "name": "Eric's Falls",
+    "path": "place-images/eric-s-falls.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Eric's%20Falls",
+    "generic": false
+  },
+  {
+    "name": "Forest Cave (Timberwolf Mountain location)",
+    "path": "place-images/forest-cave-timberwolf-mountain-location.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Forest%20Cave%20(Timberwolf%20Mountain%20location)",
+    "generic": false
+  },
+  {
+    "name": "Landing Gear",
+    "path": "place-images/landing-gear.png",
+    "source": "https://thelongdark.fandom.com/wiki/Landing%20Gear",
+    "generic": false
+  },
+  {
+    "name": "Secluded Shelf",
+    "path": "place-images/secluded-shelf.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Secluded%20Shelf",
+    "generic": false
+  },
+  {
+    "name": "Tail Section",
+    "path": "place-images/tail-section.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Tail%20Section",
+    "generic": false
+  },
+  {
+    "name": "Waterfall Cave",
+    "path": "place-images/waterfall-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Waterfall%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Wing",
+    "path": "place-images/wing.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Wing",
+    "generic": false
+  },
+  {
+    "name": "Wing (Summit)",
+    "path": "place-images/wing-summit.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Wing%20(Summit)",
+    "generic": false
+  },
+  {
+    "name": "Broad Aerie",
+    "path": "place-images/broad-aerie.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Broad%20Aerie",
+    "generic": false
+  },
+  {
+    "name": "Conductor's Dropoff",
+    "path": "place-images/conductor-s-dropoff.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Conductor's%20Dropoff",
+    "generic": false
+  },
+  {
+    "name": "Distempered Flatcars",
+    "path": "place-images/distempered-flatcars.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Distempered%20Flatcars",
+    "generic": false
+  },
+  {
+    "name": "Feedwater Cave",
+    "path": "place-images/feedwater-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Feedwater%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Immutable Hesitation",
+    "path": "place-images/immutable-hesitation.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Immutable%20Hesitation",
+    "generic": false
+  },
+  {
+    "name": "Loitering Marsh",
+    "path": "place-images/loitering-marsh.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Loitering%20Marsh",
+    "generic": false
+  },
+  {
+    "name": "Vacant Depot",
+    "path": "place-images/vacant-depot.png",
+    "source": "https://thelongdark.fandom.com/wiki/Vacant%20Depot",
+    "generic": false
+  },
+  {
+    "name": "Bountiful Overlook",
+    "path": "place-images/bountiful-overlook.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Bountiful%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "Conveyor Room",
+    "path": "place-images/conveyor-room.png",
+    "source": "https://thelongdark.fandom.com/wiki/Conveyor%20Room",
+    "generic": false
+  },
+  {
+    "name": "Craggy Passage",
+    "path": "place-images/craggy-passage.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Craggy%20Passage",
+    "generic": false
+  },
+  {
+    "name": "Desperate Elevation",
+    "path": "place-images/desperate-elevation.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Desperate%20Elevation",
+    "generic": false
+  },
+  {
+    "name": "Dubious Overlook",
+    "path": "place-images/dubious-overlook.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Dubious%20Overlook",
+    "generic": false
+  },
+  {
+    "name": "Enduring Waterfall",
+    "path": "place-images/enduring-waterfall.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Enduring%20Waterfall",
+    "generic": false
+  },
+  {
+    "name": "Flagman's Gap",
+    "path": "place-images/flagman-s-gap.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Flagman's%20Gap",
+    "generic": false
+  },
+  {
+    "name": "Forgotten Exploration",
+    "path": "place-images/forgotten-exploration.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Forgotten%20Exploration",
+    "generic": false
+  },
+  {
+    "name": "Harrowed Residence",
+    "path": "place-images/harrowed-residence.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Harrowed%20Residence",
+    "generic": false
+  },
+  {
+    "name": "Headframe Building",
+    "path": "place-images/headframe-building.png",
+    "source": "https://thelongdark.fandom.com/wiki/Headframe%20Building",
+    "generic": false
+  },
+  {
+    "name": "Idle Camp",
+    "path": "place-images/idle-camp.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Idle%20Camp",
+    "generic": false
+  },
+  {
+    "name": "Indolent Hoppers",
+    "path": "place-images/indolent-hoppers.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Indolent%20Hoppers",
+    "generic": false
+  },
+  {
+    "name": "Miner's Footpath",
+    "path": "place-images/miner-s-footpath.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Miner's%20Footpath",
+    "generic": false
+  },
+  {
+    "name": "Old Corral",
+    "path": "place-images/old-corral.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Old%20Corral",
+    "generic": false
+  },
+  {
+    "name": "Overladen Pond",
+    "path": "place-images/overladen-pond.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Overladen%20Pond",
+    "generic": false
+  },
+  {
+    "name": "Pump House",
+    "path": "place-images/pump-house.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Pump%20House",
+    "generic": false
+  },
+  {
+    "name": "Rüdiger's Machine",
+    "path": "place-images/r-diger-s-machine.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/R%C3%BCdiger's%20Machine",
+    "generic": false
+  },
+  {
+    "name": "Scaffolder's Hideout",
+    "path": "place-images/scaffolder-s-hideout.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Scaffolder's%20Hideout",
+    "generic": false
+  },
+  {
+    "name": "Smoker's Cave",
+    "path": "place-images/smoker-s-cave.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Smoker's%20Cave",
+    "generic": false
+  },
+  {
+    "name": "Turbulent Pasture",
+    "path": "place-images/turbulent-pasture.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Turbulent%20Pasture",
+    "generic": false
+  },
+  {
+    "name": "Unquenched Extraction",
+    "path": "place-images/unquenched-extraction.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Unquenched%20Extraction",
+    "generic": false
+  },
+  {
+    "name": "Welkin's Window",
+    "path": "place-images/welkin-s-window.png",
+    "source": "https://thelongdark.fandom.com/wiki/Welkin's%20Window",
+    "generic": false
+  },
+  {
+    "name": "Three Strikes Farmstead",
+    "path": "place-images/three-strikes-farmstead.jpg",
+    "source": "https://thelongdark.fandom.com/wiki/Three%20Strikes%20Farmstead",
+    "generic": false
+  }
+]
