@@ -21,7 +21,7 @@
   const $ = id => document.getElementById(id);
   const el = {
     image: $("map-image"), stage: $("map-stage"), viewport: $("map-viewport"), frame: $("map-frame"), markers: $("map-markers"), ring: $("focus-ring"),
-    list: $("sidebar-list"), search: $("search"), title: $("map-title"),
+    list: $("sidebar-list"), regionNav: $("region-nav"), search: $("search"), searchResults: $("search-results"), title: $("map-title"),
     count: $("item-count"), countLabel: $("count-label"), crumb: $("crumb-current"), separator: $("crumb-separator"),
     back: $("back-button"), footer: $("map-footer-left"), legend: $("map-legend"), legendPreview: $("map-legend-preview"), legendDialog: $("legend-dialog"), legendLarge: $("map-legend-large"), legendTitle: $("legend-title"), loading: $("loading"), sidebar: $("sidebar"), status: $("data-status"),
     dialog: $("photo-dialog"), photoTitle: $("photo-title"), photoRegion: $("photo-region"), photoImage: $("photo-image"), photoNote: $("photo-note"), photoSource: $("photo-source"), photoKicker: $("photo-kicker"), photoPreview: $("photo-map-preview"), photoMapImage: $("photo-map-image"),
@@ -38,13 +38,105 @@
   const isMain = id => !["crumbling_highway", "far_range", "ravine", "winding_river", "keepers_pass", "langston_mine", "transition_cave", "connections"].includes(id);
   const isFar = id => ["forsaken_airfield", "sundered_pass", "zone_of_contamination", "transfer_pass"].includes(id);
   const clean = text => String(text).toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  function renderRegionNav() {
+    el.regionNav.replaceChildren();
+    const groups = [
+      { title: "Suur Karu saar", regions: state.regions.filter(region => isMain(region.id) && !isFar(region.id)) },
+      { title: "Kauge territoorium", regions: state.regions.filter(region => isFar(region.id)) },
+      { title: "Üleminekualad", regions: state.regions.filter(region => !isMain(region.id) && region.id !== "connections") }
+    ];
+    groups.forEach(group => {
+      const wrapper = document.createElement("div");
+      wrapper.className = "region-category";
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "region-category-button" + (group.regions.some(region => region.id === state.region?.id) ? " active" : "");
+      button.textContent = group.title;
+      button.setAttribute("aria-haspopup", "true");
+      button.setAttribute("aria-expanded", "false");
+      const menu = document.createElement("div");
+      menu.className = "region-subnav";
+      menu.setAttribute("role", "menu");
+      group.regions.forEach(region => {
+        const option = document.createElement("button");
+        option.type = "button";
+        option.className = "region-option" + (state.region?.id === region.id ? " active" : "");
+        option.textContent = region.name;
+        option.setAttribute("role", "menuitem");
+        option.setAttribute("aria-current", state.region?.id === region.id ? "page" : "false");
+        option.addEventListener("click", () => {
+          if (!state.region) navigateRegion(region.id); else openRegion(region.id);
+          closeRegionMenus();
+        });
+        menu.append(option);
+      });
+      button.addEventListener("click", () => {
+        const opening = !wrapper.classList.contains("is-open");
+        closeRegionMenus();
+        if (opening) {
+          wrapper.classList.add("is-open");
+          button.setAttribute("aria-expanded", "true");
+        }
+      });
+      wrapper.append(button, menu);
+      el.regionNav.append(wrapper);
+    });
+  }
+  function closeRegionMenus() {
+    el.regionNav.querySelectorAll(".region-category.is-open").forEach(item => item.classList.remove("is-open"));
+    el.regionNav.querySelectorAll(".region-category-button").forEach(item => item.setAttribute("aria-expanded", "false"));
+  }
+  function renderSearchResults() {
+    const query = clean(el.search.value.trim());
+    el.searchResults.replaceChildren();
+    el.searchResults.hidden = !query;
+    if (!query) return;
+    const regions = state.regions.filter(region => clean(region.name).includes(query));
+    const places = state.places.filter(place => clean(place.name).includes(query));
+    const addResults = (title, items, type) => {
+      if (!items.length) return;
+      const heading = document.createElement("div");
+      heading.className = "search-result-heading";
+      heading.textContent = title;
+      el.searchResults.append(heading);
+      items.forEach(item => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "search-result";
+        button.setAttribute("role", "option");
+        button.textContent = type === "place" ? `${item.name} · ${regionById(item.region)?.name || "Piirkond"}` : item.name;
+        button.addEventListener("click", () => {
+          if (type === "place") openPlace(item);
+          else if (!state.region) navigateRegion(item.id);
+          else openRegion(item.id);
+          el.search.value = "";
+          el.searchResults.hidden = true;
+          renderList();
+        });
+        el.searchResults.append(button);
+      });
+    };
+    addResults("PIIRKONNAD", regions, "region");
+    addResults("KOHAD", places, "place");
+    if (!regions.length && !places.length) {
+      const empty = document.createElement("div");
+      empty.className = "search-result-empty";
+      empty.textContent = "Sobivaid piirkondi ega kohti ei leitud.";
+      el.searchResults.append(empty);
+    }
+  }
   const addGroup = (title, items, type) => {
     if (!items.length) return;
     const header = document.createElement("div");
     header.className = "group-label";
     header.innerHTML = `<span>${title}</span><span>${items.length}</span>`;
     el.list.append(header);
-    items.forEach(item => {
+    const orderedItems = type === "place" ? [...items].sort((a, b) => {
+      const aHasPhoto = imageFor(a.name, a.region)?.kind !== "map" && !!imageFor(a.name, a.region);
+      const bHasPhoto = imageFor(b.name, b.region)?.kind !== "map" && !!imageFor(b.name, b.region);
+      return Number(aHasPhoto) - Number(bHasPhoto) || a.name.localeCompare(b.name, "et");
+    }) : items;
+    orderedItems.forEach(item => {
       const row = document.createElement("button");
       row.className = type === "place" ? "place-row" : "region-row";
       if (type === "region" && state.region?.id === item.id || type === "place" && state.place === item.name && state.region?.id === item.region) row.classList.add("active");
@@ -52,7 +144,17 @@
       const name = document.createElement("span"); name.textContent = item.name;
       row.append(dot, name);
       if (type === "region") { const count = document.createElement("small"); count.textContent = placesFor(item.id).length || ""; row.append(count); }
-      if (type === "place") { const photo = document.createElement("small"); photo.className = "photo-badge"; const image = imageFor(item.name, item.region); photo.textContent = image && image.kind !== "map" ? "PILT" : "KAART"; row.append(photo); }
+      if (type === "place") {
+        const badge = document.createElement("small");
+        badge.className = "photo-badge";
+        const image = imageFor(item.name, item.region);
+        const icon = document.createElement("img");
+        icon.src = image && image.kind !== "map" ? "place-images/image-plus-icon.svg" : "place-images/map-icon.svg";
+        icon.alt = "";
+        badge.setAttribute("aria-label", image && image.kind !== "map" ? "Kohast on pilt" : "Kohal on kaardiikoon");
+        badge.append(icon);
+        row.append(badge);
+      }
       row.addEventListener("click", () => { if (type === "place") openPlace(item); else if (!state.region) navigateRegion(item.id); else openRegion(item.id); closeMenu(); });
       el.list.append(row);
     });
@@ -76,8 +178,6 @@
       const back = document.createElement("button"); back.className = "region-row"; back.textContent = "← Kõik piirkonnad"; back.addEventListener("click", () => openWorld()); el.list.prepend(back);
       return;
     }
-    addGroup("SUUR KARU SAAR", state.regions.filter(r => isMain(r.id) && !isFar(r.id)), "region");
-    addGroup("KAUGE TERRITOORIUM", state.regions.filter(r => isFar(r.id)), "region");
     addGroup("ÜLEMINEKUALAD", state.regions.filter(r => !isMain(r.id) && r.id !== "connections"), "region");
     addGroup("PUNKRID", state.places.filter(isBunker), "place");
     addGroup("LISAVAATED", state.regions.filter(r => r.id === "connections"), "region");
@@ -95,7 +195,7 @@
         pin.style.top = `${(box[1] + box[3]) * 50}%`;
         pin.title = place.name;
         pin.setAttribute("aria-label", `Suurenda kohta ${place.name}`);
-        pin.addEventListener("click", event => { event.stopPropagation(); selectPlace(place.name, true); });
+        pin.addEventListener("click", event => { event.stopPropagation(); selectPlace(place.name); });
         el.markers.append(pin);
       });
       updateMarkerScale();
@@ -153,9 +253,9 @@
     const photo = imageFor(name, state.region.id);
     el.mapPhotoTitle.textContent = name;
     el.mapPhotoRegion.textContent = photo?.kind === "map" ? "Koha kaart" : photo ? state.region.name : `${state.region.name} · piirkonnakaart`;
-    el.mapPhotoImage.src = photo?.path || state.region.maps[0];
+    el.mapPhotoImage.src = photo?.path || "place-images/summit.jpg";
     el.mapPhotoImage.alt = photo ? `${name} – pilt mängust The Long Dark` : `${name} asukoha piirkonnakaart`;
-    el.mapPhotoSource.href = photo?.source || "https://steamcommunity.com/sharedfiles/filedetails/?id=3255435617";
+    el.mapPhotoSource.href = photo?.source || "https://thelongdark.fandom.com/wiki/Summit";
     el.mapPhoto.hidden = false;
     positionMapPhoto();
     el.mapPhotoImage.onload = positionMapPhoto;
@@ -298,10 +398,10 @@
     el.stage.style.opacity = "1";
     state.region = null; state.place = null; el.search.value = "";
     el.title.textContent = "Maailmakaart parandatud proportsioonidega";
-    el.count.textContent = state.regions.filter(r => isMain(r.id)).length; el.countLabel.textContent = "PIIRKONDA";
+    el.count.textContent = state.regions.filter(r => r.id !== "connections").length; el.countLabel.textContent = "PIIRKONDA";
     el.crumb.textContent = ""; el.separator.hidden = true; el.back.hidden = true;
     el.footer.textContent = "Vali piirkond kaardilt või vasakult nimekirjast.";
-    renderList(); setImage(WORLD_IMAGE, "The Long Darki maailmakaart");
+    renderRegionNav(); renderList(); renderSearchResults(); setImage(WORLD_IMAGE, "The Long Darki maailmakaart");
     if (writeHash) syncHash();
   }
   function openRegion(id, selectedPlace = null, writeHash = true, onReady = null) {
@@ -316,7 +416,7 @@
     el.count.textContent = count; el.countLabel.textContent = "KOHTA";
     el.crumb.textContent = region.name.toLocaleUpperCase(); el.separator.hidden = false; el.back.hidden = false;
     el.footer.textContent = count ? `${count} kohta selles piirkonnas · loendi nimed avavad täpse asukoha.` : "Selle vaate kohta pole veel kohanimekirja.";
-    renderList();
+    renderRegionNav(); renderList(); renderSearchResults();
     setImage(region.maps[0], `${region.name} detailkaart`, () => {
       if (selectedPlace) {
         const box = state.boxes[id]?.[selectedPlace];
@@ -345,8 +445,8 @@
     const photo = imageFor(name, state.region?.id);
     el.photoTitle.textContent = name;
     el.photoRegion.textContent = state.region?.name || "The Long Dark";
-    el.photoImage.hidden = !photo;
-    el.photoPreview.hidden = !!photo;
+    el.photoImage.hidden = false;
+    el.photoPreview.hidden = true;
     if (photo) {
       el.photoImage.src = photo.path;
       el.photoImage.alt = `${name} – pilt mängust The Long Dark`;
@@ -355,18 +455,14 @@
       el.photoSource.href = photo.source;
       el.photoSource.textContent = "Vaata pildi allikat ↗";
     } else {
-      const box = state.boxes[state.region?.id]?.[name];
-      el.photoKicker.textContent = "ASUKOHT KAARDIL";
-      el.photoNote.textContent = box ? "Selle koha eraldi fotot ei leitud. Kaardilõik näitab selle asukohta." : "Selle koha eraldi fotot ega täpset kaardikoordinaati ei leitud. Näidatud on piirkonnakaart.";
-      el.photoSource.href = "https://steamcommunity.com/sharedfiles/filedetails/?id=3255435617";
-      el.photoSource.textContent = "Vaata kaardi allikat ↗";
-      el.photoPreview.classList.remove("has-target");
-      el.photoMapImage.onload = () => positionMapPreview(box);
-      el.photoMapImage.alt = box ? `${name} asukoht ${state.region.name} piirkonnakaardil` : `${state.region.name} piirkonnakaart`;
-      el.photoMapImage.src = state.region?.maps[0] || WORLD_IMAGE;
+      el.photoImage.src = "place-images/summit.jpg";
+      el.photoImage.alt = "The Long Darki maastikuvaade";
+      el.photoKicker.textContent = "PIIRKONNA PILT";
+      el.photoNote.textContent = "Selle koha eraldi fotot ei leitud. Näidatud on The Long Darki maastikuvaade.";
+      el.photoSource.href = "https://thelongdark.fandom.com/wiki/Summit";
+      el.photoSource.textContent = "Vaata pildi allikat ↗";
     }
     if (!el.dialog.open) el.dialog.showModal();
-    if (!photo && el.photoMapImage.complete && el.photoMapImage.naturalWidth) positionMapPreview(state.boxes[state.region?.id]?.[name]);
   }
   function positionMapPreview(box) {
     const img = el.photoMapImage;
@@ -416,12 +512,14 @@
       el.count.textContent = current ? placesFor(current).length : regions.filter(r => isMain(r.id)).length;
     } catch { el.status.textContent = "Kohalikud kaardiandmed"; }
   }
-  el.search.addEventListener("input", renderList);
-  el.search.addEventListener("keydown", event => { if (event.key === "Enter") el.list.querySelector(".region-row,.place-row")?.click(); });
+  el.search.addEventListener("input", () => { renderList(); renderSearchResults(); });
+  el.search.addEventListener("focus", renderSearchResults);
+  el.search.addEventListener("keydown", event => { if (event.key === "Enter") el.searchResults.querySelector(".search-result")?.click(); if (event.key === "Escape") el.searchResults.hidden = true; });
+  document.addEventListener("pointerdown", event => { if (!el.regionNav.contains(event.target)) { closeRegionMenus(); if (el.regionNav.contains(document.activeElement)) document.activeElement.blur(); } });
   document.addEventListener("keydown", event => {
     if (el.dialog.open) return;
     if (event.key === "/" && document.activeElement !== el.search) { event.preventDefault(); el.search.focus(); }
-    if (event.key === "Escape") { closeMenu(); if (!el.mapPhoto.hidden) hideMapPhoto(); else if (document.activeElement === el.search) { el.search.value = ""; el.search.blur(); renderList(); } else if (state.region) openWorld(); }
+    if (event.key === "Escape") { if (el.regionNav.querySelector(".region-category.is-open")) { closeRegionMenus(); if (el.regionNav.contains(document.activeElement)) document.activeElement.blur(); return; } closeMenu(); if (!el.mapPhoto.hidden) hideMapPhoto(); else if (document.activeElement === el.search) { el.search.value = ""; el.search.blur(); renderList(); } else if (state.region) openWorld(); }
   });
   $("home-link").addEventListener("click", () => openWorld());
   el.back.addEventListener("click", () => openWorld());
